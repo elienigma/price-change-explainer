@@ -1,0 +1,48 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Development backups
+development_backups/
+*_backup.py
+*_stage*.py
+
+# Virtual environments
+.venv/
+venv/
+
+# Confidential company data
+data/raw/
+data/processed/
+
+# Generated financial data and reports
+outputs/
+
+# Application packaging
+build/
+dist/
+installer_output/
+
+# Local archives
+*.zip
+*.7z
+*.rar
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+~$*
