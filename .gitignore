@@ -1,48 +1,50 @@
-# Environment and credentials
+# Credentials / local configuration
 .env
 .env.*
 !.env.example
 *.pem
 *.key
+*.p12
+*.pfx
 
-# Python cache
+# Dependency and Python caches
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .coverage
 htmlcov/
+.venv/
+venv/
+node_modules/
 
 # Development backups
 development_backups/
 *_backup.py
 *_stage*.py
 
-# Virtual environments
-.venv/
-venv/
-
-# Confidential company data
+# Private source and generated financial data
 data/raw/
 data/processed/
-
-# Generated financial data and reports
 outputs/
+exports/
+company_files/
 
-# Application packaging
+# Package outputs; attach video to README as user attachment, do not commit it
 build/
 dist/
 installer_output/
-
-# Local archives
+*.exe
+*.mp4
+*.mov
+*.sqlite
+*.db
 *.zip
 *.7z
 *.rar
 
-# IDE configuration
+# IDE and temp
 .vscode/
 .idea/
-
-# Temporary files
 *.log
 *.tmp
 ~$*
