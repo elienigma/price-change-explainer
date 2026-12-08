@@ -35,9 +35,21 @@ The source and installed-app layouts, boundaries and module names are explained 
 | PDF/DOCX/Markdown/TXT exports | Built and locally tested |
 | Windows portable bundle and per-user Inno Setup installer | Built locally; no installer asset attached to GitHub Release yet |
 | Fully self-contained first-run setup wizard, Test key button, folder selection | **Not implemented** |
-| Redistributable `sample_data/` and automatic sample-mode installation | **Not implemented** |
+| Fictional sample for offline desktop demonstration | **UI-only generator added**; full raw SAP/Excel sample and first-run sample mode remain incomplete |
 | Public benchmark with two models, held-out cases, token/cost run logs | **Incomplete** |
 | Final screen-recorded demo embedded here | **Pending** |
+
+## Fictional offline demo — no SAP files or AI key required
+
+For a self-contained **desktop UI demonstration** (not a full ingestion test), generate a clearly marked synthetic product with four imaginary suppliers, including one **missing reason** and one **medium-confidence inferred pricing basis**:
+
+```cmd
+python -m pip install -r requirements.txt
+python sample_data\make_sample.py --install
+python src\app.py
+```
+
+Choose **900001 — DEMO KETTLE 1.0L (SYNTHETIC)**. Expected old cost RM 50, new RM 55, price effect RM 3.80, FX effect RM 1.20 and supplier reason coverage 75%. Review the missing reason on the Supplier Evidence page; Practice Mode should not invent one. See [sample_data/README.md](sample_data/README.md). The sample source CSVs are simplified fictional evidence files and **not** the original SAP/Excel ingestion formats required for final grading.
 
 ## How to use the Windows application
 
@@ -84,7 +96,7 @@ python -m pytest tests/test_public_smoke.py -q
 python src/app.py
 ```
 
-The final command requires numeric product JSON files in `outputs/ai_context/`; otherwise the application reports missing product data. Full dataset-dependent tests require the privately supplied original files and processed data. See [DEVELOPING.md](DEVELOPING.md) for setup, test, preprocessing and installer-build steps.
+The final command requires numeric product JSON files in `outputs/ai_context/`; otherwise the application reports missing product data. You can install the separate fictional product with `python sample_data\make_sample.py --install`. Full dataset-dependent tests require the privately supplied original files and processed data. See [DEVELOPING.md](DEVELOPING.md) for setup, test, preprocessing and installer-build steps.
 
 ## Security and limits
 

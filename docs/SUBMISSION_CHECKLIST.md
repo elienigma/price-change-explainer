@@ -15,7 +15,8 @@ This checklist follows the original course's `SUBMISSION.md` and `GRADING_CRITER
 ## Submission-critical work remaining
 
 - [ ] Embed a **real 1–3 minute screen-recorded demo** as a GitHub attachment playable inline in README; include cleaning, a working UI answer, source tracing and a hard case.
-- [ ] Prepare source-compatible, **fictional** `sample_data/` (maximum 3 products, both legacy/Excel folder layouts) plus generation script; keep evaluation holdouts outside the sample.
+- [x] A **fictional UI-only** `sample_data/make_sample.py` generator exists and creates a runnable product context plus simplified evidence CSVs; it is not real SAP/Excel input.
+- [ ] Prepare a **source-compatible** fictional raw SAP CSV/TXT + Excel sample (maximum 3 products), accepted by the real preprocessing scripts and first-run setup; keep evaluation holdouts outside it.
 - [ ] Implement **first-run popup** with key validation, legacy export and Excel folder selection, sample-mode button and safe settings in the user's data directory. **Current GUI does not offer this.**
 - [ ] Build a **company-data-free, key-free** installer; test independently on a clean Windows 10/11 computer without Python, Node or Docker.
 - [ ] Attach verified `.exe` installer **to v1.0.0 or a newer GitHub Release** (current v1.0.0 has zero assets) and add a user-facing download link.

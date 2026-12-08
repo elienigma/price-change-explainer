@@ -36,6 +36,17 @@ See [docs/DATA_SETUP.md](docs/DATA_SETUP.md) for the six export filenames, two E
 
 The desktop application reads numeric `outputs/ai_context/<product_id>.json` files. A fresh clone without such data will not show the original dashboard. Do not place sensitive or unapproved context JSON into Git or a public installer.
 
+## Synthetic GUI sample without confidential data
+
+From the repository root after installing the dependencies:
+
+```powershell
+python sample_data/make_sample.py --install
+python src/app.py
+```
+
+This adds a fictional product **900001** to `outputs/ai_context/`, with three components and four suppliers. It deliberately includes a missing reason. Source references in this example point to generated synthetic CSVs. **This is not a full source-compatible SAP/Excel sample** and does not replace the real preprocessing validation; see [sample_data/README.md](sample_data/README.md).
+
 ## Start the interface
 
 ```powershell

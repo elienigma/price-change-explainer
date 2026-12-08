@@ -29,6 +29,11 @@ outputs/
 exports/
 company_files/
 
+# Locally generated fictional sample (recreated from sample_data/make_sample.py)
+sample_data/ai_context/
+sample_data/exports/
+sample_data/company_files/
+
 # Package outputs; attach video to README as user attachment, do not commit it
 build/
 dist/

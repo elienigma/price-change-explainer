@@ -10,6 +10,8 @@ The workflow:
 
 The smoke suite checks the basic source/build layout, offline practice-provider behavior, an entirely mocked successful live response, and safe handling of an entirely mocked authentication error.
 
+The separate `tests/test_fictional_sample.py` also verifies the fictional offline GUI context generator's totals, source-row fields and missing-reason fixture. It uses no company files or API calls. This is still **not** a test of the real SAP/Excel cleaning pipeline.
+
 This is deliberately a narrow check. It does **not** run the 98 dataset-dependent tests or verify cost decomposition, GUI rendering, PDF correctness, the PyInstaller build, Inno Setup, or live API behavior. Do not put real datasets or API credentials into GitHub Actions. A failed workflow should be investigated rather than treated as a substitute for local acceptance tests.
 
 To run the smoke checks locally:

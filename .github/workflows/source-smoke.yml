@@ -27,3 +27,5 @@ jobs:
         run: python -m pip install -r requirements.txt
       - name: Run dataset-free smoke checks
         run: python -m pytest tests/test_public_smoke.py -q
+      - name: Verify fictional sample generator (no SAP or API required)
+        run: python -m pytest tests/test_fictional_sample.py -q
